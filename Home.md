@@ -3,5 +3,5 @@
 ## Git
 Branching strategy: Github flow
 
-Rules:
+Branch rules:
 * Not allowed to push directly to master.
